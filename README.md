@@ -48,3 +48,6 @@ implementation("androidx.constraintlayout:constraintlayout-compose:1.1.1")
 
 ---
 Este guia serve como base para entender como evitar o aninhamento excessivo de `Rows` e `Columns` em interfaces Android modernas.
+
+<img width="447" height="933" alt="Captura de ecrã 2026-04-10 163716" src="https://github.com/user-attachments/assets/3c1ed6c5-3ce3-429a-b6ab-89365b66e644" />
+
